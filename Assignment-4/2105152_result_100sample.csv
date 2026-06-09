@@ -1,0 +1,301 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1733888538617,633,moodle,301,Moved Permanently,Thread Group 1-1,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,633,0,560
+1733888539252,192,home,200,OK,Thread Group 1-1,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,191,0,0
+1733888539445,158,notice,200,OK,Thread Group 1-1,text,true,,3583,459,2,2,https://cse.buet.ac.bd/home/notice,157,0,0
+1733888539457,267,moodle,301,Moved Permanently,Thread Group 1-2,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,267,0,209
+1733888539725,120,home,200,OK,Thread Group 1-2,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,120,0,0
+1733888539846,103,notice,200,OK,Thread Group 1-2,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,102,0,0
+1733888540449,351,moodle,301,Moved Permanently,Thread Group 1-3,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,350,0,201
+1733888540800,160,home,200,OK,Thread Group 1-3,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,159,0,0
+1733888540961,73,notice,200,OK,Thread Group 1-3,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,73,0,0
+1733888541450,416,moodle,301,Moved Permanently,Thread Group 1-4,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,415,0,236
+1733888541866,136,home,200,OK,Thread Group 1-4,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,135,0,0
+1733888542002,117,notice,200,OK,Thread Group 1-4,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,116,0,0
+1733888542449,307,moodle,301,Moved Permanently,Thread Group 1-5,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,307,0,222
+1733888542757,129,home,200,OK,Thread Group 1-5,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,129,0,0
+1733888542887,112,notice,200,OK,Thread Group 1-5,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,111,0,0
+1733888543450,256,moodle,301,Moved Permanently,Thread Group 1-6,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,256,0,161
+1733888543707,116,home,200,OK,Thread Group 1-6,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,116,0,0
+1733888543824,109,notice,200,OK,Thread Group 1-6,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,109,0,0
+1733888544449,227,moodle,301,Moved Permanently,Thread Group 1-7,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,227,0,151
+1733888544677,88,home,200,OK,Thread Group 1-7,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,88,0,0
+1733888544766,72,notice,200,OK,Thread Group 1-7,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,71,0,0
+1733888545452,189,moodle,301,Moved Permanently,Thread Group 1-8,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,189,0,140
+1733888545642,175,home,200,OK,Thread Group 1-8,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,174,0,0
+1733888545818,119,notice,200,OK,Thread Group 1-8,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,118,0,0
+1733888546456,346,moodle,301,Moved Permanently,Thread Group 1-9,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,346,0,155
+1733888546803,362,home,200,OK,Thread Group 1-9,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,361,0,0
+1733888547166,287,notice,200,OK,Thread Group 1-9,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,286,0,0
+1733888547462,478,moodle,301,Moved Permanently,Thread Group 1-10,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,478,0,408
+1733888547941,97,home,200,OK,Thread Group 1-10,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,97,0,0
+1733888548040,491,notice,200,OK,Thread Group 1-10,text,true,,3583,459,2,2,https://cse.buet.ac.bd/home/notice,490,0,0
+1733888548460,1193,moodle,301,Moved Permanently,Thread Group 1-11,text,false,"The operation lasted too long: It took 1,193 milliseconds, but should not have lasted longer than 1,000 milliseconds.",505,454,2,2,https://cse.buet.ac.bd/moodle,1193,0,722
+1733888549657,424,home,200,OK,Thread Group 1-11,text,true,,7496,452,2,2,https://cse.buet.ac.bd/home,424,0,0
+1733888549464,793,moodle,301,Moved Permanently,Thread Group 1-12,text,true,,505,454,2,2,https://cse.buet.ac.bd/moodle,793,0,604
+1733888550086,238,notice,200,OK,Thread Group 1-11,text,true,,3583,459,2,2,https://cse.buet.ac.bd/home/notice,237,0,0
+1733888550258,540,home,200,OK,Thread Group 1-12,text,true,,7496,452,2,2,https://cse.buet.ac.bd/home,540,0,0
+1733888550799,728,notice,200,OK,Thread Group 1-12,text,true,,3583,459,3,3,https://cse.buet.ac.bd/home/notice,727,0,0
+1733888550465,2049,moodle,301,Moved Permanently,Thread Group 1-13,text,false,"The operation lasted too long: It took 2,049 milliseconds, but should not have lasted longer than 1,000 milliseconds.",505,454,3,3,https://cse.buet.ac.bd/moodle,2049,0,1452
+1733888551455,1945,moodle,301,Moved Permanently,Thread Group 1-14,text,false,"The operation lasted too long: It took 1,945 milliseconds, but should not have lasted longer than 1,000 milliseconds.",505,454,3,3,https://cse.buet.ac.bd/moodle,1944,0,1332
+1733888552516,896,home,200,OK,Thread Group 1-13,text,false,"The operation lasted too long: It took 896 milliseconds, but should not have lasted longer than 800 milliseconds.",7496,452,3,3,https://cse.buet.ac.bd/home,895,0,0
+1733888552451,1087,moodle,301,Moved Permanently,Thread Group 1-15,text,false,"The operation lasted too long: It took 1,087 milliseconds, but should not have lasted longer than 1,000 milliseconds.",505,454,4,4,https://cse.buet.ac.bd/moodle,1087,0,956
+1733888553401,141,home,200,OK,Thread Group 1-14,text,true,,7496,452,4,4,https://cse.buet.ac.bd/home,140,0,0
+1733888553413,138,notice,200,OK,Thread Group 1-13,text,true,,3583,459,4,4,https://cse.buet.ac.bd/home/notice,138,0,0
+1733888553543,59,notice,200,OK,Thread Group 1-14,text,true,,3583,459,3,3,https://cse.buet.ac.bd/home/notice,58,0,0
+1733888553539,97,home,200,OK,Thread Group 1-15,text,true,,7496,452,2,2,https://cse.buet.ac.bd/home,96,0,0
+1733888553450,243,moodle,301,Moved Permanently,Thread Group 1-16,text,true,,505,454,2,2,https://cse.buet.ac.bd/moodle,243,0,153
+1733888553637,155,notice,200,OK,Thread Group 1-15,text,true,,3583,459,2,2,https://cse.buet.ac.bd/home/notice,155,0,0
+1733888553695,108,home,200,OK,Thread Group 1-16,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,107,0,0
+1733888553804,98,notice,200,OK,Thread Group 1-16,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,97,0,0
+1733888554452,352,moodle,301,Moved Permanently,Thread Group 1-17,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,352,0,266
+1733888554805,79,home,200,OK,Thread Group 1-17,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,78,0,0
+1733888554886,77,notice,200,OK,Thread Group 1-17,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,76,0,0
+1733888555455,303,moodle,301,Moved Permanently,Thread Group 1-18,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,303,0,233
+1733888555760,136,home,200,OK,Thread Group 1-18,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,136,0,0
+1733888555897,221,notice,200,OK,Thread Group 1-18,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,220,0,0
+1733888556451,236,moodle,301,Moved Permanently,Thread Group 1-19,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,236,0,158
+1733888556688,119,home,200,OK,Thread Group 1-19,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,118,0,0
+1733888556809,83,notice,200,OK,Thread Group 1-19,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,82,0,0
+1733888557452,351,moodle,301,Moved Permanently,Thread Group 1-20,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,351,0,235
+1733888557804,413,home,200,OK,Thread Group 1-20,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,412,0,0
+1733888558218,104,notice,200,OK,Thread Group 1-20,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,104,0,0
+1733888558451,271,moodle,301,Moved Permanently,Thread Group 1-21,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,271,0,201
+1733888558723,87,home,200,OK,Thread Group 1-21,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,86,0,0
+1733888558812,107,notice,200,OK,Thread Group 1-21,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,107,0,0
+1733888559454,227,moodle,301,Moved Permanently,Thread Group 1-22,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,227,0,169
+1733888559682,93,home,200,OK,Thread Group 1-22,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,93,0,0
+1733888559776,105,notice,200,OK,Thread Group 1-22,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,105,0,0
+1733888560452,510,moodle,301,Moved Permanently,Thread Group 1-23,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,510,0,396
+1733888560963,161,home,200,OK,Thread Group 1-23,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,160,0,0
+1733888561124,116,notice,200,OK,Thread Group 1-23,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,116,0,0
+1733888561460,351,moodle,301,Moved Permanently,Thread Group 1-24,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,351,0,229
+1733888561812,216,home,200,OK,Thread Group 1-24,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,215,0,0
+1733888562029,308,notice,200,OK,Thread Group 1-24,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,308,0,0
+1733888562451,501,moodle,301,Moved Permanently,Thread Group 1-25,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,501,0,297
+1733888562953,210,home,200,OK,Thread Group 1-25,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,209,0,0
+1733888563164,198,notice,200,OK,Thread Group 1-25,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,197,0,0
+1733888563451,513,moodle,301,Moved Permanently,Thread Group 1-26,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,513,0,435
+1733888563966,159,home,200,OK,Thread Group 1-26,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,158,0,0
+1733888564126,117,notice,200,OK,Thread Group 1-26,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,116,0,0
+1733888564451,243,moodle,301,Moved Permanently,Thread Group 1-27,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,243,0,161
+1733888564695,110,home,200,OK,Thread Group 1-27,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,109,0,0
+1733888564806,116,notice,200,OK,Thread Group 1-27,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,115,0,0
+1733888565453,346,moodle,301,Moved Permanently,Thread Group 1-28,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,346,0,268
+1733888565800,126,home,200,OK,Thread Group 1-28,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,125,0,0
+1733888565927,105,notice,200,OK,Thread Group 1-28,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,105,0,0
+1733888566452,436,moodle,301,Moved Permanently,Thread Group 1-29,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,436,0,276
+1733888566890,115,home,200,OK,Thread Group 1-29,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,114,0,0
+1733888567007,108,notice,200,OK,Thread Group 1-29,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,107,0,0
+1733888567454,231,moodle,301,Moved Permanently,Thread Group 1-30,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,231,0,143
+1733888567686,117,home,200,OK,Thread Group 1-30,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,116,0,0
+1733888567804,80,notice,200,OK,Thread Group 1-30,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,79,0,0
+1733888568453,223,moodle,301,Moved Permanently,Thread Group 1-31,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,223,0,158
+1733888568677,169,home,200,OK,Thread Group 1-31,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,168,0,0
+1733888568847,158,notice,200,OK,Thread Group 1-31,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,158,0,0
+1733888569451,234,moodle,301,Moved Permanently,Thread Group 1-32,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,234,0,159
+1733888569686,91,home,200,OK,Thread Group 1-32,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,90,0,0
+1733888569778,226,notice,200,OK,Thread Group 1-32,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,225,0,0
+1733888570451,475,moodle,301,Moved Permanently,Thread Group 1-33,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,475,0,389
+1733888570928,95,home,200,OK,Thread Group 1-33,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,95,0,0
+1733888571024,96,notice,200,OK,Thread Group 1-33,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,96,0,0
+1733888571450,273,moodle,301,Moved Permanently,Thread Group 1-34,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,273,0,198
+1733888571724,117,home,200,OK,Thread Group 1-34,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,116,0,0
+1733888571842,86,notice,200,OK,Thread Group 1-34,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,86,0,0
+1733888572450,229,moodle,301,Moved Permanently,Thread Group 1-35,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,229,0,148
+1733888572680,80,home,200,OK,Thread Group 1-35,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,79,0,0
+1733888572761,119,notice,200,OK,Thread Group 1-35,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,119,0,0
+1733888573463,211,moodle,301,Moved Permanently,Thread Group 1-36,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,211,0,147
+1733888573675,82,home,200,OK,Thread Group 1-36,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,81,0,0
+1733888573758,78,notice,200,OK,Thread Group 1-36,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,78,0,0
+1733888574451,224,moodle,301,Moved Permanently,Thread Group 1-37,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,224,0,147
+1733888574675,86,home,200,OK,Thread Group 1-37,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,86,0,0
+1733888574762,109,notice,200,OK,Thread Group 1-37,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,108,0,0
+1733888575449,226,moodle,301,Moved Permanently,Thread Group 1-38,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,226,0,159
+1733888575676,94,home,200,OK,Thread Group 1-38,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,94,0,0
+1733888575772,118,notice,200,OK,Thread Group 1-38,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,117,0,0
+1733888576450,266,moodle,301,Moved Permanently,Thread Group 1-39,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,266,0,195
+1733888576718,89,home,200,OK,Thread Group 1-39,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,88,0,0
+1733888576808,81,notice,200,OK,Thread Group 1-39,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,81,0,0
+1733888577453,181,moodle,301,Moved Permanently,Thread Group 1-40,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,181,0,140
+1733888577635,89,home,200,OK,Thread Group 1-40,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,88,0,0
+1733888577725,72,notice,200,OK,Thread Group 1-40,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,72,0,0
+1733888578453,367,moodle,301,Moved Permanently,Thread Group 1-41,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,367,0,241
+1733888578821,243,home,200,OK,Thread Group 1-41,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,243,0,0
+1733888579065,180,notice,200,OK,Thread Group 1-41,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,180,0,0
+1733888579451,600,moodle,301,Moved Permanently,Thread Group 1-42,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,600,0,442
+1733888580055,204,home,200,OK,Thread Group 1-42,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,204,0,0
+1733888580260,254,notice,200,OK,Thread Group 1-42,text,true,,3583,459,2,2,https://cse.buet.ac.bd/home/notice,253,0,0
+1733888580452,866,moodle,301,Moved Permanently,Thread Group 1-43,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,866,0,589
+1733888581319,106,home,200,OK,Thread Group 1-43,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,106,0,0
+1733888581427,100,notice,200,OK,Thread Group 1-43,text,true,,3583,459,2,2,https://cse.buet.ac.bd/home/notice,100,0,0
+1733888581450,386,moodle,301,Moved Permanently,Thread Group 1-44,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,386,0,229
+1733888581838,171,home,200,OK,Thread Group 1-44,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,171,0,0
+1733888582010,104,notice,200,OK,Thread Group 1-44,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,103,0,0
+1733888582450,309,moodle,301,Moved Permanently,Thread Group 1-45,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,309,0,230
+1733888582760,120,home,200,OK,Thread Group 1-45,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,119,0,0
+1733888582881,90,notice,200,OK,Thread Group 1-45,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,90,0,0
+1733888583451,225,moodle,301,Moved Permanently,Thread Group 1-46,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,225,0,149
+1733888583677,90,home,200,OK,Thread Group 1-46,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,89,0,0
+1733888583768,71,notice,200,OK,Thread Group 1-46,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,70,0,0
+1733888584463,258,moodle,301,Moved Permanently,Thread Group 1-47,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,258,0,187
+1733888584723,131,home,200,OK,Thread Group 1-47,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,130,0,0
+1733888584855,211,notice,200,OK,Thread Group 1-47,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,211,0,0
+1733888585450,308,moodle,301,Moved Permanently,Thread Group 1-48,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,308,0,239
+1733888585759,92,home,200,OK,Thread Group 1-48,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,91,0,0
+1733888585852,106,notice,200,OK,Thread Group 1-48,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,106,0,0
+1733888586451,253,moodle,301,Moved Permanently,Thread Group 1-49,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,253,0,155
+1733888586705,175,home,200,OK,Thread Group 1-49,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,175,0,0
+1733888586881,96,notice,200,OK,Thread Group 1-49,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,95,0,0
+1733888587449,230,moodle,301,Moved Permanently,Thread Group 1-50,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,230,0,166
+1733888587680,61,home,200,OK,Thread Group 1-50,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,60,0,0
+1733888587742,101,notice,200,OK,Thread Group 1-50,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,101,0,0
+1733888588451,263,moodle,301,Moved Permanently,Thread Group 1-51,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,263,0,188
+1733888588715,88,home,200,OK,Thread Group 1-51,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,88,0,0
+1733888588804,77,notice,200,OK,Thread Group 1-51,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,77,0,0
+1733888589451,270,moodle,301,Moved Permanently,Thread Group 1-52,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,270,0,193
+1733888589722,79,home,200,OK,Thread Group 1-52,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,78,0,0
+1733888589802,79,notice,200,OK,Thread Group 1-52,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,78,0,0
+1733888590452,223,moodle,301,Moved Permanently,Thread Group 1-53,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,223,0,151
+1733888590678,91,home,200,OK,Thread Group 1-53,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,90,0,0
+1733888590770,119,notice,200,OK,Thread Group 1-53,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,119,0,0
+1733888591450,225,moodle,301,Moved Permanently,Thread Group 1-54,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,225,0,136
+1733888591676,85,home,200,OK,Thread Group 1-54,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,84,0,0
+1733888591762,94,notice,200,OK,Thread Group 1-54,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,93,0,0
+1733888592451,266,moodle,301,Moved Permanently,Thread Group 1-55,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,266,0,196
+1733888592718,108,home,200,OK,Thread Group 1-55,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,107,0,0
+1733888592826,93,notice,200,OK,Thread Group 1-55,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,93,0,0
+1733888593449,231,moodle,301,Moved Permanently,Thread Group 1-56,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,231,0,153
+1733888593680,89,home,200,OK,Thread Group 1-56,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,88,0,0
+1733888593770,71,notice,200,OK,Thread Group 1-56,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,70,0,0
+1733888594459,382,moodle,301,Moved Permanently,Thread Group 1-57,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,382,0,306
+1733888594842,96,home,200,OK,Thread Group 1-57,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,95,0,0
+1733888594939,101,notice,200,OK,Thread Group 1-57,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,100,0,0
+1733888595453,229,moodle,301,Moved Permanently,Thread Group 1-58,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,229,0,153
+1733888595682,121,home,200,OK,Thread Group 1-58,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,120,0,0
+1733888595804,116,notice,200,OK,Thread Group 1-58,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,116,0,0
+1733888596450,272,moodle,301,Moved Permanently,Thread Group 1-59,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,272,0,192
+1733888596723,118,home,200,OK,Thread Group 1-59,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,117,0,0
+1733888596842,192,notice,200,OK,Thread Group 1-59,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,192,0,0
+1733888597450,264,moodle,301,Moved Permanently,Thread Group 1-60,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,264,0,194
+1733888597715,134,home,200,OK,Thread Group 1-60,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,133,0,0
+1733888597849,122,notice,200,OK,Thread Group 1-60,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,121,0,0
+1733888598449,440,moodle,301,Moved Permanently,Thread Group 1-61,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,440,0,340
+1733888598890,139,home,200,OK,Thread Group 1-61,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,138,0,0
+1733888599030,171,notice,200,OK,Thread Group 1-61,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,171,0,0
+1733888599450,233,moodle,301,Moved Permanently,Thread Group 1-62,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,233,0,156
+1733888599684,119,home,200,OK,Thread Group 1-62,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,119,0,0
+1733888599804,126,notice,200,OK,Thread Group 1-62,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,126,0,0
+1733888600449,231,moodle,301,Moved Permanently,Thread Group 1-63,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,231,0,151
+1733888600681,129,home,200,OK,Thread Group 1-63,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,128,0,0
+1733888600811,128,notice,200,OK,Thread Group 1-63,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,128,0,0
+1733888601451,409,moodle,301,Moved Permanently,Thread Group 1-64,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,409,0,152
+1733888601861,148,home,200,OK,Thread Group 1-64,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,147,0,0
+1733888602010,71,notice,200,OK,Thread Group 1-64,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,71,0,0
+1733888602450,211,moodle,301,Moved Permanently,Thread Group 1-65,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,211,0,151
+1733888602662,96,home,200,OK,Thread Group 1-65,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,95,0,0
+1733888602758,81,notice,200,OK,Thread Group 1-65,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,81,0,0
+1733888603453,267,moodle,301,Moved Permanently,Thread Group 1-66,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,267,0,190
+1733888603720,94,home,200,OK,Thread Group 1-66,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,93,0,0
+1733888603815,65,notice,200,OK,Thread Group 1-66,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,64,0,0
+1733888604451,227,moodle,301,Moved Permanently,Thread Group 1-67,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,227,0,152
+1733888604679,84,home,200,OK,Thread Group 1-67,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,83,0,0
+1733888604763,276,notice,200,OK,Thread Group 1-67,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,276,0,0
+1733888605450,225,moodle,301,Moved Permanently,Thread Group 1-68,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,225,0,148
+1733888605676,90,home,200,OK,Thread Group 1-68,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,89,0,0
+1733888605766,79,notice,200,OK,Thread Group 1-68,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,79,0,0
+1733888606451,236,moodle,301,Moved Permanently,Thread Group 1-69,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,236,0,154
+1733888606688,115,home,200,OK,Thread Group 1-69,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,115,0,0
+1733888606804,65,notice,200,OK,Thread Group 1-69,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,65,0,0
+1733888607450,310,moodle,301,Moved Permanently,Thread Group 1-70,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,310,0,234
+1733888607762,102,home,200,OK,Thread Group 1-70,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,101,0,0
+1733888607865,97,notice,200,OK,Thread Group 1-70,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,96,0,0
+1733888608459,346,moodle,301,Moved Permanently,Thread Group 1-71,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,346,0,262
+1733888608806,118,home,200,OK,Thread Group 1-71,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,117,0,0
+1733888608925,115,notice,200,OK,Thread Group 1-71,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,115,0,0
+1733888609449,230,moodle,301,Moved Permanently,Thread Group 1-72,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,229,0,151
+1733888609679,125,home,200,OK,Thread Group 1-72,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,124,0,0
+1733888609805,86,notice,200,OK,Thread Group 1-72,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,85,0,0
+1733888610448,277,moodle,301,Moved Permanently,Thread Group 1-73,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,277,0,197
+1733888610729,124,home,200,OK,Thread Group 1-73,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,124,0,0
+1733888610854,101,notice,200,OK,Thread Group 1-73,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,100,0,0
+1733888611450,358,moodle,301,Moved Permanently,Thread Group 1-74,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,358,0,242
+1733888611809,182,home,200,OK,Thread Group 1-74,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,181,0,0
+1733888611991,86,notice,200,OK,Thread Group 1-74,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,85,0,0
+1733888612450,265,moodle,301,Moved Permanently,Thread Group 1-75,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,265,0,151
+1733888612716,178,home,200,OK,Thread Group 1-75,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,178,0,0
+1733888612895,134,notice,200,OK,Thread Group 1-75,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,134,0,0
+1733888613451,226,moodle,301,Moved Permanently,Thread Group 1-76,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,225,0,174
+1733888613678,93,home,200,OK,Thread Group 1-76,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,93,0,0
+1733888613772,69,notice,200,OK,Thread Group 1-76,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,69,0,0
+1733888614449,231,moodle,301,Moved Permanently,Thread Group 1-77,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,230,0,143
+1733888614681,88,home,200,OK,Thread Group 1-77,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,88,0,0
+1733888614770,69,notice,200,OK,Thread Group 1-77,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,69,0,0
+1733888615451,232,moodle,301,Moved Permanently,Thread Group 1-78,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,232,0,151
+1733888615684,81,home,200,OK,Thread Group 1-78,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,81,0,0
+1733888615766,109,notice,200,OK,Thread Group 1-78,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,109,0,0
+1733888616455,327,moodle,301,Moved Permanently,Thread Group 1-79,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,326,0,269
+1733888616782,94,home,200,OK,Thread Group 1-79,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,94,0,0
+1733888616878,77,notice,200,OK,Thread Group 1-79,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,77,0,0
+1733888617450,269,moodle,301,Moved Permanently,Thread Group 1-80,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,269,0,188
+1733888617720,96,home,200,OK,Thread Group 1-80,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,95,0,0
+1733888617816,104,notice,200,OK,Thread Group 1-80,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,103,0,0
+1733888618450,249,moodle,301,Moved Permanently,Thread Group 1-81,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,249,0,189
+1733888618700,101,home,200,OK,Thread Group 1-81,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,101,0,0
+1733888618802,74,notice,200,OK,Thread Group 1-81,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,73,0,0
+1733888619450,233,moodle,301,Moved Permanently,Thread Group 1-82,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,233,0,154
+1733888619684,120,home,200,OK,Thread Group 1-82,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,119,0,0
+1733888619805,106,notice,200,OK,Thread Group 1-82,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,106,0,0
+1733888620463,215,moodle,301,Moved Permanently,Thread Group 1-83,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,215,0,141
+1733888620679,102,home,200,OK,Thread Group 1-83,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,101,0,0
+1733888620782,102,notice,200,OK,Thread Group 1-83,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,102,0,0
+1733888621452,278,moodle,301,Moved Permanently,Thread Group 1-84,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,278,0,157
+1733888621731,117,home,200,OK,Thread Group 1-84,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,116,0,0
+1733888621850,66,notice,200,OK,Thread Group 1-84,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,65,0,0
+1733888622452,398,moodle,301,Moved Permanently,Thread Group 1-85,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,398,0,153
+1733888622851,108,home,200,OK,Thread Group 1-85,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,107,0,0
+1733888622959,75,notice,200,OK,Thread Group 1-85,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,75,0,0
+1733888623449,432,moodle,301,Moved Permanently,Thread Group 1-86,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,432,0,310
+1733888623883,116,home,200,OK,Thread Group 1-86,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,116,0,0
+1733888624000,112,notice,200,OK,Thread Group 1-86,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,112,0,0
+1733888624451,229,moodle,301,Moved Permanently,Thread Group 1-87,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,229,0,163
+1733888624680,80,home,200,OK,Thread Group 1-87,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,80,0,0
+1733888624761,71,notice,200,OK,Thread Group 1-87,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,71,0,0
+1733888625450,199,moodle,301,Moved Permanently,Thread Group 1-88,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,199,0,151
+1733888625650,84,home,200,OK,Thread Group 1-88,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,84,0,0
+1733888625735,188,notice,200,OK,Thread Group 1-88,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,187,0,0
+1733888626449,266,moodle,301,Moved Permanently,Thread Group 1-89,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,266,0,193
+1733888626716,92,home,200,OK,Thread Group 1-89,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,91,0,0
+1733888626809,111,notice,200,OK,Thread Group 1-89,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,110,0,0
+1733888627451,224,moodle,301,Moved Permanently,Thread Group 1-90,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,224,0,149
+1733888627676,83,home,200,OK,Thread Group 1-90,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,82,0,0
+1733888627761,115,notice,200,OK,Thread Group 1-90,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,114,0,0
+1733888628450,231,moodle,301,Moved Permanently,Thread Group 1-91,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,231,0,162
+1733888628684,76,home,200,OK,Thread Group 1-91,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,75,0,0
+1733888628761,112,notice,200,OK,Thread Group 1-91,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,112,0,0
+1733888629449,230,moodle,301,Moved Permanently,Thread Group 1-92,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,230,0,150
+1733888629680,87,home,200,OK,Thread Group 1-92,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,86,0,0
+1733888629768,120,notice,200,OK,Thread Group 1-92,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,120,0,0
+1733888630464,253,moodle,301,Moved Permanently,Thread Group 1-93,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,253,0,187
+1733888630719,87,home,200,OK,Thread Group 1-93,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,86,0,0
+1733888630807,73,notice,200,OK,Thread Group 1-93,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,73,0,0
+1733888631451,313,moodle,301,Moved Permanently,Thread Group 1-94,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,313,0,160
+1733888631765,164,home,200,OK,Thread Group 1-94,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,164,0,0
+1733888631930,94,notice,200,OK,Thread Group 1-94,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,94,0,0
+1733888632450,304,moodle,301,Moved Permanently,Thread Group 1-95,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,304,0,235
+1733888632755,89,home,200,OK,Thread Group 1-95,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,89,0,0
+1733888632844,69,notice,200,OK,Thread Group 1-95,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,69,0,0
+1733888633451,228,moodle,301,Moved Permanently,Thread Group 1-96,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,228,0,175
+1733888633680,120,home,200,OK,Thread Group 1-96,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,119,0,0
+1733888633801,120,notice,200,OK,Thread Group 1-96,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,119,0,0
+1733888634452,240,moodle,301,Moved Permanently,Thread Group 1-97,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,240,0,160
+1733888634692,107,home,200,OK,Thread Group 1-97,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,106,0,0
+1733888634801,74,notice,200,OK,Thread Group 1-97,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,73,0,0
+1733888635450,230,moodle,301,Moved Permanently,Thread Group 1-98,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,230,0,148
+1733888635681,85,home,200,OK,Thread Group 1-98,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,85,0,0
+1733888635767,113,notice,200,OK,Thread Group 1-98,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,112,0,0
+1733888636449,231,moodle,301,Moved Permanently,Thread Group 1-99,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,231,0,155
+1733888636682,305,home,200,OK,Thread Group 1-99,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,304,0,0
+1733888636988,162,notice,200,OK,Thread Group 1-99,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,161,0,0
+1733888637449,397,moodle,301,Moved Permanently,Thread Group 1-100,text,true,,505,454,1,1,https://cse.buet.ac.bd/moodle,397,0,288
+1733888637847,101,home,200,OK,Thread Group 1-100,text,true,,7496,452,1,1,https://cse.buet.ac.bd/home,100,0,0
+1733888637948,116,notice,200,OK,Thread Group 1-100,text,true,,3583,459,1,1,https://cse.buet.ac.bd/home/notice,116,0,0
