@@ -1,10 +1,6 @@
 # CSE 214 `Software Engineering`
 
-## How to run on VS Code
-- Clone the repository to your local machine.
-- Open workspace settings [`.vscode/settings.json`](./.vscode/settings.json) in VS Code.
-- Change the `java.project.sourcePaths` in the `settings.json` file of the workspace accordingly. Keep the parent directory of the main class of the desired problem only (e.g. `Assignment-1/Problem1`).
-- Run the main class of the desired problem.
+This repository contains the assignments  completed as part of the CSE 214 (Software Engineering Sessional) course.
 
 <hr>
 
